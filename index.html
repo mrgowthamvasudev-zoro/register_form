@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <style>
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }  
+      body{
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+      h2{
+       text-align: center;
+      }
+    form{
+       width: 100%;
+       max-width: 500px;
+    }
+     .input_box{
+        
+        margin-bottom: 15px;
+
+    }
+      .input_box input{
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    color: black;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin: .7rem 0;
+     }
+     
+     .button_group{
+        display: flex;
+        
+        gap: 10px;
+        
+        
+     }
+     .button_group button{
+       flex: 1;
+       padding: 12px;
+       font-size: 16px;
+       border-radius: 8px;
+       cursor: pointer;
+     }
+     @media (max-width : 480px){
+        .button_group{
+            flex-direction: column;
+        }
+     }
+    </style>
+</head>
+<body>
+    
+    <form>
+        <h2>REGISTRATION FORM</h2>
+    <div class="input_box">
+        <input type="text" name="name" placeholder="First Name" required>
+    </div>
+    <div class="input_box">
+        <input type="text" name="name" placeholder="Last Name">
+    </div>
+    <div class="input_box">
+        <input type="date" name="date" placeholder="Date of Birth" >
+    </div>
+    <div class="input_box">
+        <input type="text" name="email" placeholder="Email Address" required>
+    </div>
+    <div class="input_box">
+        <input type="number" name="phone" placeholder="Mobile Numbere" required>
+    </div>
+    <div class="button_group">
+     <button type="submit">Submit</button>
+     <button type="reset">Reset</button>
+    </div>
+    
+    
+    
+    </form>
+    
+    
+</body>
+</html>
